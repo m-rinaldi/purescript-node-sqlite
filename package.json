@@ -18,6 +18,6 @@
   },
   "devDependencies": {
     "purescript": "^0.15.17",
-    "spago": "^1.0.5"
+    "spago": "^1.0.6"
   }
 }
